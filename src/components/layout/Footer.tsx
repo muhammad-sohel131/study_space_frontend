@@ -30,7 +30,7 @@ export function Footer() {
  Your premium study companion. Book distraction-free study seats and access a vast library of resources to achieve your academic goals.
  </p>
  <div className="flex gap-4">
- <a href="#" className="text-slate-500 hover:text-slate-900 transition-colors">
+ <a href="https://www.facebook.com/share/1G6xb642md/" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-slate-900 transition-colors">
  <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
  <path fillRule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clipRule="evenodd" />
  </svg>
@@ -140,7 +140,7 @@ export function Footer() {
  </p>
  <div className="flex gap-6 text-sm">
  <span className="text-slate-500 flex items-center gap-1">
- Made with <span className="text-violet-500">&hearts;</span> for students
+ Made By <span className="font-semibold text-violet-600">Mehrab &amp; Rozin</span>
  </span>
  </div>
  </div>
